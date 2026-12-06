@@ -11,14 +11,12 @@
             "id": "ba8825b9202c023d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "インスタバズる戦略用コンテンツ一覧_ver0.5.md",
-                "mode": "source",
-                "source": false
+                "file": "ビジュアル仕様書/天姫_MIXXIA_多方向基準画/images/TEN_00_Front.png"
               },
-              "icon": "lucide-file",
-              "title": "インスタバズる戦略用コンテンツ一覧_ver0.5"
+              "icon": "lucide-image",
+              "title": "TEN_00_Front"
             }
           },
           {
@@ -97,7 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 445.500057220459
+    "width": 300
   },
   "right": {
     "id": "04f8379e197e2b7a",
@@ -204,16 +202,9 @@
   },
   "active": "ba8825b9202c023d",
   "lastOpenFiles": [
-    "インスタパズる戦略企画用マスターログ（202608〜）.md",
-    "01_動画制作標準仕様書/FlovaAI_SeaArtAI_料金比較と運用方針_2026-11-03.md",
-    "01_動画制作標準仕様書/SeaArtAI_Film_Neo_光姫ルミア_4回実験検証記録_2026-11-03.md",
-    "01_動画制作標準仕様書/SeaArt動画生成_3回連続失敗・検証記録と再発防止仕様書_Ver0.1.md",
-    "インスタ分析用/竜宮Instagram_Reels分析_2026-11-15_2026-11-28.md",
+    "インスタ分析用/竜宮Instagram_週次リール分析_2026-11-30.md",
     "インスタ分析用/竜宮Instagram_週次リール分析_2026-11-23.md",
-    "インスタ分析用/竜宮Instagram_Reels分析_2026-11-01_2026-11-16.md",
-    "インスタ分析用/竜宮Instagram_週次リール分析_2026-11-16.md",
-    "インスタ分析用/竜宮Instagram_2026年10月リール分析_Obsidian.md",
-    "ビジュアル仕様書/天姫_MIXXIA_多方向基準画/images/TEN_00_Front.png",
+    "インスタ分析用/竜宮Instagram_Reels分析_2026-11-15_2026-11-28.md",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images/OTO_L15.png",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images/OTO_R90.png",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images/OTO_00_Front.png",
@@ -223,6 +214,7 @@
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/history/NG_180_Back_attempt1.png",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images/OTO_L45.png",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images/OTO_L90.png",
+    "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images/OTO_R15.png",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/history",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/音姫_MIXXIA_人物単独_多方向基準画制作仕様書_Ver0.2.md",
     "ビジュアル仕様書/音姫_MIXXIA_上半身_多方向基準画/images",
@@ -238,6 +230,9 @@
     "ビジュアル仕様書/音姫_ギター_多方向基準画/QA_Report.md",
     "ビジュアル仕様書/音姫_ギター_多方向基準画/音姫_MIXXIA_多方向基準画制作仕様書_Ver0.1.md",
     "ビジュアル仕様書/音姫_ギター_多方向基準画",
+    "01_動画制作標準仕様書/SeaArt動画生成_3回連続失敗・検証記録と再発防止仕様書_Ver0.1.md",
+    "インスタ分析用/竜宮Instagram_週次リール分析_2026-11-16.md",
+    "インスタ分析用/竜宮Instagram_Reels分析_2026-11-01_2026-11-16.md",
     "ビジュアル仕様書/天姫_MIXXIA_多方向基準画/天姫_MIXXIA_多方向基準画制作仕様書_Ver0.1.md",
     "ビジュアル仕様書/OTOHIME_MIXXIA_8DIRECTION_Ver0.1/音姫_MIXXIA_多方向基準画制作仕様書_Ver0.1.md",
     "インスタ分析用/竜宮Instagram_Reels分析_2026-11-02_2026-11-11.md",
@@ -249,6 +244,9 @@
     "01_動画制作標準仕様書/光の骨格モチーフ｜汎用画像生成プロンプト仕様 Ver0.3.md",
     "ビジュアル仕様書/UMIHIME_MIXXIA_8DIRECTION_Ver0.1/海姫_MIXXIA_多方向基準画制作仕様書_Ver0.1.md",
     "ビジュアル仕様書/UMIHIME_MIXXIA_8DIRECTION_Ver0.1/QA_Report.md",
-    "ビジュアル仕様書/光姫_MIXXIA_クリオネドレス多方向基準画/images"
+    "ビジュアル仕様書/光姫_MIXXIA_クリオネドレス多方向基準画/Regeneration_Log.md",
+    "ビジュアル仕様書/光姫_MIXXIA_クリオネドレス多方向基準画/QA_Report.md",
+    "ビジュアル仕様書/光姫_MIXXIA_クリオネドレス多方向基準画/images",
+    "ビジュアル仕様書/光姫_MIXXIA_多方向基準画（上半身）/Regeneration_Log.md"
   ]
 }
